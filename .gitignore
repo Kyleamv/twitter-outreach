@@ -1,0 +1,26 @@
+# API keys and secrets
+.env
+
+# Database
+*.db
+*.db-shm
+*.db-wal
+
+# Data files (follower lists, personal data)
+data/
+
+# Output files
+*.xlsx
+*.log
+output.txt
+test_output.txt
+dm_log.txt
+errors.log
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# macOS
+.DS_Store
